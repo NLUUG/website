@@ -2,11 +2,11 @@
 call_to_action: "Word lid"
 call_to_action_url: "https://ledenadmin.nluug.nl/enroll.php"
 categories:
-- lidmaatschap
+  - lidmaatschap
 date: 2023-05-05T19:00:45+02:00
 description: "Leer meer over het lidmaatschap van de NLUUG, de vereniging van professionele gebruikers van open systemen en open standaarden"
 tags:
-- lidmaatschap
+  - lidmaatschap
 title: "Lidmaatschap"
 show_child_pages: true
 ---
@@ -38,8 +38,8 @@ Als je werkgever deelneemt aan een Bedrijfsregeling (zie hieronder) dan kan de l
 
 | Type              | Excl. BTW  | Incl. BTW  |
 | ---               | ---------: | ---------: |
-| Lid (persoon)     | € 165,00   | € 199,65   |
-| Student (voltijd) |  € 35,12   |  € 42,50   |
+| Lid (persoon)     | € 169,42   | € 205,00   |
+| Student (voltijd) |  € 42,36   |  € 51,25   |
 
 Als je werkgever geen Bedrijfsregeling met ons heeft getroffen, maar wel bij ons bekend is, dan zetten de naam van de werkgever op je persoonlijke contributie-factuur. Bij sommige werkgevers kan de contributie aan de NLUUG worden gedeclareerd.
 
@@ -79,11 +79,11 @@ Onderstaande tabel toont de tarieven voor een Bedrijfsregeling. De eerste kolom 
 
 | Code |  max L/S/I | Excl. BTW   |  Incl. BTW  |
 | ---  | :--------: | ----------: | ----------: |
-| D1   |   1        | € 165,00    | € 199,65    |
-| D2   |   3        | € 330,00    | € 399,30    |
-| D4   |   5        | € 660,00    | € 798,60    |
-| D8   |  10        | € 1.320,00  | € 1.597,20  |
-| DP   |  20        | € 2.640,00  | € 3.194,40  |
+| D1   |   1        | € 169,42    | € 205,00    |
+| D2   |   3        | € 338,84    | € 410,00    |
+| D4   |   5        | € 677,68    | € 820,00    |
+| D8   |  10        | € 1.355,36  | € 1.640,00  |
+| DP   |  20        | € 2.710,72  | € 3.280,00  |
 
 ### Wijzigingen
 
