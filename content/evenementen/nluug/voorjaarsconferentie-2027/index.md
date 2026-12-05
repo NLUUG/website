@@ -24,9 +24,9 @@ event_address:
   city: "Delft"
   country_name: "The Netherlands"
 event_attendance_mode: "offline"
-event_cfp_start_date: 2027-01-01T00:00:00+02:00
-event_cfp_close_date: 2027-03-06T23:59:59+02:00
-event_cfp_link: https://cfp.nluug.nl/nluug-voorjaarsconferentie-2027/cfp
+event_cfp_start_date: 2026-01-01T00:00:00+02:00
+event_cfp_close_date: 2027-01-01T23:59:59+02:00
+event_cfp_link: https://cfp.nluug.nl/nluug-voorjaarsconferentie-2027-2026/cfp
 event_description: "Voorjaarsconferentie 2027 van de vereniging NLUUG in aula van TU Delft"
 event_images:
 event_members_only: true
@@ -34,7 +34,7 @@ event_organizers:
   - organizer:
     id: nluug
     name: NLUUG
-event_register_start_date: 2027-04-01
+event_register_start_date: 2027-03-01
 event_register_end_date: 2027-04-13
 event_register_link: https://leden.nluug.nl/aanmelden/index.cgi?action=event
 event_sponsors:
