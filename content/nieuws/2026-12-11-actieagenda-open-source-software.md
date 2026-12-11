@@ -7,7 +7,7 @@ description: "De vereniging NLUUG heeft een gezamenlijke oproep ondertekend gena
 slug: oproep-actieagenda-open-source-software
 tags:
   - nieuws
-title: "Oproep actieagenda Open Source software"
+title: "Oproep actieagenda open source software"
 ---
 
 De vereniging NLUUG heeft een gezamenlijke oproep ondertekend genaamd Actieagenda Open Source Software. Deze oproep werd 10 december 2026 in ontvangst genomen door staatssecretaris Willemijn Aerdts (Digitale Zaken en ministerie van Economische Zaken). In deze oproep vragen we om een actieagenda te formuleren en financiëren ten behoeve van open source software.
